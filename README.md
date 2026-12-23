@@ -20,7 +20,7 @@ orders.csv (~340k rows) is not stored in this repository due to GitHub's 25MB we
 ## Progress Log
 - 21 Dec (Day 1): Data loading, cleaning, QA table (M1), Q1, Q10, Q11 — done
 - 22 Dec (Day 2): Unit economics (M2), Q2–Q6 — done
-- 23 Dec (Day 3): Q7–Q12, experiment readout (M4)
+- 23 Dec (Day 3): Q7–Q12, experiment readout (M4), answer table — done
 - 24 Dec (Day 4): Streamlit dashboard (M5)
 - 25 Dec (Day 5): CFO memo (M6), AI judgment (M7), report
 - 26 Dec (Day 6): Final checks and submission
