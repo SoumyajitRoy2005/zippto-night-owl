@@ -9,7 +9,7 @@ st.set_page_config(
     layout="wide",
 )
 
-# ---------------- PREMIUM CSS (FINAL) ----------------
+# ---------------- PREMIUM CSS (FRESH FINAL) ----------------
 st.markdown("""
 <style>
     .stApp { background: linear-gradient(180deg, #0B1220 0%, #0F172A 100%); color: #E2E8F0; }
@@ -49,15 +49,16 @@ st.markdown("""
         background-color: #F8FAFC !important; border: 1px solid #38BDF8 !important;
     }
 
-    /* Alert banners */
-    div[data-testid="stAlert"] p, div[data-testid="stAlert"] div, div[data-testid="stAlert"] span {
-        color: #0F172A !important; font-weight: 700 !important; opacity: 1 !important;
-    }
+    /* Alert banners: dark red bg + white text */
     div[data-testid="stAlert"] {
-        background-color: #FEE2E2 !important; border: 1px solid #EF4444 !important;
+        background-color: #3B1219 !important;
+        border: 1px solid #7F1D1D !important;
+        border-radius: 8px !important;
     }
-    div[data-testid="stAlert"][data-baseweb="notification"] {
-        background-color: #DCFCE7 !important; border: 1px solid #22C55E !important;
+    div[data-testid="stAlert"] p, div[data-testid="stAlert"] div, div[data-testid="stAlert"] span {
+        color: #FFFFFF !important;
+        font-weight: 700 !important;
+        opacity: 1 !important;
     }
 </style>
 """, unsafe_allow_html=True)
