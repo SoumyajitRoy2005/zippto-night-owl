@@ -9,7 +9,7 @@ st.set_page_config(
     layout="wide",
 )
 
-# ---------------- PREMIUM CSS (FRESH FINAL) ----------------
+# ---------------- PREMIUM CSS ----------------
 st.markdown("""
 <style>
     .stApp { background: linear-gradient(180deg, #0B1220 0%, #0F172A 100%); color: #E2E8F0; }
@@ -47,22 +47,6 @@ st.markdown("""
     }
     div.stButton > button {
         background-color: #F8FAFC !important; border: 1px solid #38BDF8 !important;
-    }
-
-    /* Alert banners: dark red bg + white text */
-    div[data-testid="stAlert"], 
-    div[data-testid="stNotification"], 
-    div.stAlert {
-        background-color: #3B1219 !important;
-        border: 1px solid #7F1D1D !important;
-        border-radius: 8px !important;
-    }
-    div[data-testid="stAlert"] *, 
-    div[data-testid="stNotification"] *, 
-    div.stAlert * {
-        color: #FFFFFF !important;
-        font-weight: 700 !important;
-        opacity: 1 !important;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -133,10 +117,23 @@ if st.session_state.page == "landing":
 
     st.markdown("---")
 
+    # Custom dark-red banner (matches the exact look)
     if night_margin < 0:
-        st.error(f"### Verdict: Night orders LOSE ₹{abs(night_margin):.2f} per order (Day orders earn ₹{day_margin:.2f})")
+        st.markdown(f"""
+        <div style="background-color:#3B1219; border:1px solid #EF4444; border-radius:10px; padding:18px 22px; margin:16px 0;">
+            <span style="color:#FFFFFF; font-weight:700; font-size:1.15rem;">
+                Verdict: Night orders LOSE ₹{abs(night_margin):.2f} per order (Day orders earn ₹{day_margin:.2f})
+            </span>
+        </div>
+        """, unsafe_allow_html=True)
     else:
-        st.success(f"### Verdict: Night orders EARN ₹{night_margin:.2f} per order (Day: ₹{day_margin:.2f})")
+        st.markdown(f"""
+        <div style="background-color:#14532D; border:1px solid #22C55E; border-radius:10px; padding:18px 22px; margin:16px 0;">
+            <span style="color:#FFFFFF; font-weight:700; font-size:1.15rem;">
+                Verdict: Night orders EARN ₹{night_margin:.2f} per order (Day: ₹{day_margin:.2f})
+            </span>
+        </div>
+        """, unsafe_allow_html=True)
 
     st.markdown("<br>", unsafe_allow_html=True)
     if st.button("Enter Dashboard →", use_container_width=True):
@@ -207,9 +204,21 @@ night_margin = night_d["contribution"].mean() if len(night_d) else 0
 day_margin = day_d["contribution"].mean() if len(day_d) else 0
 
 if night_margin < 0:
-    st.error(f"**Key finding:** Night orders lose ₹{abs(night_margin):.2f} per order (day orders earn ₹{day_margin:.2f}).")
+    st.markdown(f"""
+    <div style="background-color:#3B1219; border:1px solid #EF4444; border-radius:10px; padding:14px 20px; margin:12px 0;">
+        <span style="color:#FFFFFF; font-weight:600; font-size:1rem;">
+            Key finding: Night orders lose ₹{abs(night_margin):.2f} per order (day orders earn ₹{day_margin:.2f}).
+        </span>
+    </div>
+    """, unsafe_allow_html=True)
 else:
-    st.success(f"**Key finding:** Night orders earn ₹{night_margin:.2f} per order (day: ₹{day_margin:.2f}).")
+    st.markdown(f"""
+    <div style="background-color:#14532D; border:1px solid #22C55E; border-radius:10px; padding:14px 20px; margin:12px 0;">
+        <span style="color:#FFFFFF; font-weight:600; font-size:1rem;">
+            Key finding: Night orders earn ₹{night_margin:.2f} per order (day: ₹{day_margin:.2f}).
+        </span>
+    </div>
+    """, unsafe_allow_html=True)
 
 tab1, tab2, tab3 = st.tabs(["Overview", "Cities & Hours", "Drill-down"])
 
