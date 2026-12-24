@@ -10,13 +10,33 @@ st.markdown("""
 <style>
     .stApp { background: linear-gradient(180deg, #0B1220 0%, #0F172A 100%); color: #E2E8F0; }
     section[data-testid="stSidebar"] { background: #0A0F1C; border-right: 1px solid #1E293B; }
-    div[data-testid="stMetric"] { background: linear-gradient(135deg, #111C33 0%, #16223D 100%); border: 1px solid #24324F; border-radius: 14px; padding: 14px 16px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); }
-    div[data-testid="stMetric"] label { color: #94A3B8 !important; font-size: 0.72rem !important; letter-spacing: 0.05em; text-transform: uppercase; }
-    div[data-testid="stMetricValue"] { color: #F8FAFC !important; font-size: 1.35rem !important; font-weight: 700 !important; }
+    div[data-testid="stMetric"] {
+        background: linear-gradient(135deg, #111C33 0%, #16223D 100%);
+        border: 1px solid #24324F; border-radius: 14px;
+        padding: 14px 16px; box-shadow: 0 4px 18px rgba(0,0,0,0.35);
+    }
+    div[data-testid="stMetric"] label {
+        color: #94A3B8 !important; font-size: 0.72rem !important;
+        letter-spacing: 0.05em; text-transform: uppercase;
+    }
+    div[data-testid="stMetricValue"] {
+        color: #F8FAFC !important; font-size: 1.35rem !important; font-weight: 700 !important;
+    }
     h1 { color: #F8FAFC !important; font-weight: 800 !important; }
     h2, h3 { color: #E2E8F0 !important; font-weight: 700 !important; }
     button[data-baseweb="tab"] { color: #94A3B8 !important; font-weight: 600; }
-    button[data-baseweb="tab"][aria-selected="true"] { color: #38BDF8 !important; border-bottom: 2px solid #38BDF8 !important; }
+    button[data-baseweb="tab"][aria-selected="true"] {
+        color: #38BDF8 !important; border-bottom: 2px solid #38BDF8 !important;
+    }
+    div.stButton > button p {
+        color: #0F172A !important;
+        font-weight: 700 !important;
+        font-size: 1rem !important;
+    }
+    div.stButton > button {
+        background-color: #F8FAFC !important;
+        border: 1px solid #38BDF8 !important;
+    }
 </style>
 """, unsafe_allow_html=True)
 
