@@ -50,12 +50,16 @@ st.markdown("""
     }
 
     /* Alert banners: dark red bg + white text */
-    div[data-testid="stAlert"] {
+    div[data-testid="stAlert"], 
+    div[data-testid="stNotification"], 
+    div.stAlert {
         background-color: #3B1219 !important;
         border: 1px solid #7F1D1D !important;
         border-radius: 8px !important;
     }
-    div[data-testid="stAlert"] p, div[data-testid="stAlert"] div, div[data-testid="stAlert"] span {
+    div[data-testid="stAlert"] *, 
+    div[data-testid="stNotification"] *, 
+    div.stAlert * {
         color: #FFFFFF !important;
         font-weight: 700 !important;
         opacity: 1 !important;
