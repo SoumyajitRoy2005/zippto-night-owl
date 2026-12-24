@@ -9,7 +9,7 @@ st.set_page_config(
     layout="wide",
 )
 
-# ---------------- PREMIUM CSS ----------------
+# ---------------- PREMIUM CSS (FINAL) ----------------
 st.markdown("""
 <style>
     .stApp { background: linear-gradient(180deg, #0B1220 0%, #0F172A 100%); color: #E2E8F0; }
@@ -26,42 +26,38 @@ st.markdown("""
     div[data-testid="stMetricValue"] {
         color: #F8FAFC !important; font-size: 1.35rem !important; font-weight: 700 !important;
     }
-    h1 { color: #F8FAFC !important; font-weight: 800 !important; }
-    h2, h3 { color: #E2E8F0 !important; font-weight: 700 !important; }
+    h1, h2, h3 { color: #F8FAFC !important; font-weight: 700 !important; }
 
     /* Tabs */
-    button[data-baseweb="tab"] p {
-        color: #E2E8F0 !important;
-        font-weight: 600 !important;
+    button[data-baseweb="tab"] div, button[data-baseweb="tab"] p, button[data-baseweb="tab"] span {
+        color: #E2E8F0 !important; font-weight: 600 !important; opacity: 1 !important;
     }
-    button[data-baseweb="tab"][aria-selected="true"] p {
-        color: #38BDF8 !important;
-        font-weight: 700 !important;
+    button[data-baseweb="tab"][aria-selected="true"] div,
+    button[data-baseweb="tab"][aria-selected="true"] p,
+    button[data-baseweb="tab"][aria-selected="true"] span {
+        color: #38BDF8 !important; font-weight: 700 !important;
     }
     button[data-baseweb="tab"][aria-selected="true"] {
         border-bottom: 2px solid #38BDF8 !important;
     }
 
-    /* Buttons */
-    div.stButton > button p {
-        color: #0F172A !important;
-        font-weight: 700 !important;
-        font-size: 1rem !important;
+    /* Button */
+    div.stButton > button p, div.stButton > button div, div.stButton > button span {
+        color: #0F172A !important; font-weight: 700 !important;
     }
     div.stButton > button {
-        background-color: #F8FAFC !important;
-        border: 1px solid #38BDF8 !important;
+        background-color: #F8FAFC !important; border: 1px solid #38BDF8 !important;
     }
 
     /* Alert banners */
-    div[data-testid="stAlert"] {
-        background-color: #3B0D11 !important;
-        border: 1px solid #EF4444 !important;
+    div[data-testid="stAlert"] p, div[data-testid="stAlert"] div, div[data-testid="stAlert"] span {
+        color: #0F172A !important; font-weight: 700 !important; opacity: 1 !important;
     }
-    div[data-testid="stAlert"] p {
-        color: #FCA5A5 !important;
-        font-weight: 700 !important;
-        font-size: 1.05rem !important;
+    div[data-testid="stAlert"] {
+        background-color: #FEE2E2 !important; border: 1px solid #EF4444 !important;
+    }
+    div[data-testid="stAlert"][data-baseweb="notification"] {
+        background-color: #DCFCE7 !important; border: 1px solid #22C55E !important;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -219,7 +215,8 @@ base_layout = dict(
     title_font=dict(color="#F8FAFC", size=16),
     xaxis=dict(tickfont=dict(color="#FFFFFF", size=12), title_font=dict(color="#E2E8F0", size=13)),
     yaxis=dict(tickfont=dict(color="#FFFFFF", size=12), title_font=dict(color="#E2E8F0", size=13)),
-    legend=dict(font=dict(color="#E2E8F0"), bgcolor="rgba(0,0,0,0)")
+    legend=dict(font=dict(color="#E2E8F0"), bgcolor="rgba(0,0,0,0)"),
+    coloraxis_colorbar=dict(tickfont=dict(color="#F8FAFC"), title_font=dict(color="#E2E8F0"))
 )
 
 with tab1:
