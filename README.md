@@ -22,5 +22,5 @@ orders.csv (~340k rows) is not stored in this repository due to GitHub's 25MB we
 - 22 Dec (Day 2): Unit economics (M2), Q2–Q6 — done
 - 23 Dec (Day 3): Q7–Q12, experiment readout (M4), answer table — done
 - 24 Dec (Day 4): Streamlit dashboard (M5) — done
-- 25 Dec (Day 5): CFO memo (M6), AI judgment (M7), report
+- 25 Dec (Day 5): CFO memo (M6), AI judgment (M7), report — done
 - 26 Dec (Day 6): Final checks and submission
