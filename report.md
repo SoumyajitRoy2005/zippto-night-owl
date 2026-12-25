@@ -1,1 +1,8 @@
-
+- Raw rows in orders.csv: 340,249
+- Duplicate order_id rows removed (Q10): 3,702
+- UTC-stamped raw rows converted to IST (Q11): 102,224
+- Refund rows split out (negative GMV, order_id ending -R): 10,005
+- Test orders removed (is_test = True): 900
+- Non-delivered rows removed (CANCELLED etc.): 8,691
+- City spellings normalized (Gurgaon to Gurugram, BLR/Bangalore to Bengaluru, Bombay to Mumbai, Hyd to Hyderabad, trimmed spaces): 0
+- Clean delivered orders (Q1): 316,981
